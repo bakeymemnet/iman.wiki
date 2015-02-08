@@ -9,6 +9,8 @@ Ideas for this script
 
 Install
 
+Requires python and urllib2
+
 cd /usr/bin<br>
 sudo wget "https://raw.githubusercontent.com/bakeymemnet/iman/master/iman" > iman<br>
 sudo chmod 755 /usr/bin/iman<br>
