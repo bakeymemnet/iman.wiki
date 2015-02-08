@@ -25,3 +25,5 @@ How to use
 iman command<br>
 
 example: iman ls<br>
+
+Script short link http://bit.ly/iman86
